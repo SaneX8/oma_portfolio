@@ -46,6 +46,16 @@ export const projects: Project[] = [
       "Frontend built with Next.js and deployed on Vercel; PDF generation runs in a Python (ReportLab) backend deployed on Render.",
   },
   {
+    name: "Reflex Arena",
+    description:
+      "A fast-paced browser reflex game: read the enemy's attack, click the matching stance and swap gear before time runs out — across a 3-act campaign with bosses and perks.",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Web Audio API"],
+    live: "https://reflex.santeripikkarainen.com/",
+    code: "https://github.com/SaneX8/reflex-arena",
+    details:
+      "The enemy attacks with one of three styles (Arc, Blade, Bolt); the player clicks the matching stance icon, which appears in random spots, and switches to the matching gear (staff, sword, bow) with the A/S/D keys. Faster reactions give more XP (Perfect vs Good), and feint attacks change mid-swing to punish guessing. The campaign has 3 acts (Ember Outskirts, Frozen Citadel, The Hollow Throne), each with 4 waves and an HP boss; after every wave the player picks one of three perks. Beating the campaign unlocks Endless mode. Also includes three difficulty levels, combo multiplier and hype texts, persistent progression with achievements and unlockable arena themes (saved in localStorage), and procedurally generated background music built with the Web Audio API that changes for boss fights. Game logic is built around a React reducer. Playable online at reflex.santeripikkarainen.com; source code is on GitHub.",
+  },
+  {
     name: "UIM Herb XP",
     description:
       "A RuneLite plugin for Old School RuneScape Ultimate Ironman players that scans your herbs and calculates the total Herblore XP you can gain from them.",
