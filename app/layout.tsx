@@ -2,10 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { cn } from "@/lib/utils";
-import { Inter } from "next/font/google";
 import { Providers } from "@/components/Providers";
-
-const inter = Inter({ subsets: ["latin"] });
 
 const geistSans = localFont({
   src: "./fonts/GeistVF.woff",
@@ -18,10 +15,17 @@ const geistMono = localFont({
   weight: "100 900",
 });
 
+const description =
+  "Frontend-focused IT graduate building clean, intuitive, and reliable web applications. I turn ideas into fast, user-centered digital experiences.";
+
 export const metadata: Metadata = {
-  title: "Santeri Pikkarainen - Portfolio",
-  description:
-    "Frontend-focused IT graduate building clean, intuitive, and reliable web applications. I turn ideas into fast, user-centered digital experiences.",
+  title: "Santeri Pikkarainen — Front-end Developer",
+  description,
+  openGraph: {
+    title: "Santeri Pikkarainen — Front-end Developer",
+    description,
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -30,11 +34,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className={cn(inter.className, "min-h-screen antialiased ")}>
-        <Providers>
-          <main className="bg-gray-100 dark:bg-gray-900">{children}</main>
-        </Providers>
+    <html
+      lang="en"
+      className={`${geistSans.variable} ${geistMono.variable}`}
+      suppressHydrationWarning
+    >
+      <body className={cn("min-h-screen font-sans antialiased")}>
+        <Providers>{children}</Providers>
       </body>
     </html>
   );
