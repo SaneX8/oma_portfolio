@@ -20,7 +20,7 @@ export const profile = {
 
 export const skillGroups = [
   { title: "Frontend", items: ["TypeScript", "React", "Next.js", "Flutter"] },
-  { title: "Backend", items: ["Node.js", "C#", "SQL"] },
+  { title: "Backend", items: ["Node.js", "C#", "Java", "SQL"] },
   { title: "Data & BI", items: ["Power BI", "QlikView"] },
   { title: "Design", items: ["Figma", "UI/UX"] },
 ] as const;
@@ -44,6 +44,15 @@ export const projects: Project[] = [
     live: "https://ean.santeripikkarainen.com/",
     details:
       "Frontend built with Next.js and deployed on Vercel; PDF generation runs in a Python (ReportLab) backend deployed on Render.",
+  },
+  {
+    name: "UIM Herb XP",
+    description:
+      "A RuneLite plugin for Old School RuneScape Ultimate Ironman players that scans your herbs and calculates the total Herblore XP you can gain from them.",
+    tags: ["Java", "RuneLite", "Gradle"],
+    code: "https://github.com/SaneX8/uim-herb-xp",
+    details:
+      "Counts grimy, clean and noted herbs in the inventory, looting bag and seed box, covering every herb from Guam leaf to Torstol. The user picks which potion to make from each herb, and XP and level progress update to match. Herb seeds count as the herbs they would grow (configurable average yield, default 8 per seed). Optional cleaning XP. Shows the current Herblore level and the level after making everything, and updates automatically when inventory, looting bag or seed box contents change. Submitted to the RuneLite Plugin Hub (review pending).",
   },
 ];
 

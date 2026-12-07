@@ -6,7 +6,7 @@ const openai = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
 });
 
-const MODEL = process.env.OPENAI_MODEL ?? "gpt-5.4-mini";
+const MODEL = process.env.OPENAI_MODEL ?? "gpt-5.4";
 const MAX_HISTORY = 10;
 const MAX_MESSAGE_LENGTH = 1000;
 

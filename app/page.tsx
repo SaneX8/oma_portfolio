@@ -293,7 +293,7 @@ export default function Portfolio() {
                   viewport={{ once: true }}
                   transition={{ duration: 0.5, delay: i * 0.08 }}
                   className={`group relative flex flex-col rounded-2xl border bg-card p-6 transition hover:-translate-y-1 hover:border-primary/40 hover:shadow-xl hover:shadow-primary/5 ${
-                    i === 0 ? "md:col-span-2" : ""
+                    projects.length % 2 === 1 && i === 0 ? "md:col-span-2" : ""
                   }`}
                 >
                   <div className="mb-3 flex items-start justify-between gap-4">
