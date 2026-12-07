@@ -235,7 +235,7 @@ export default function Portfolio() {
               {[
                 { value: "10+", label: "Technologies" },
                 { value: "Frontend", label: "Main focus" },
-                { value: "Full", label: "Stack curious" },
+                { value: "2024", label: "IT graduate, LAB" },
                 { value: "FI / EN", label: "Languages" },
               ].map((stat) => (
                 <div key={stat.label} className="rounded-2xl border bg-card p-5">

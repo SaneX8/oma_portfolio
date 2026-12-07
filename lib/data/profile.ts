@@ -6,7 +6,7 @@ export const profile = {
   name: "Santeri Pikkarainen",
   title: "Front-end Developer",
   location: "Finland",
-  languages: ["Finnish", "English"],
+  languages: ["Finnish (native)", "English (good)", "Swedish (basic)", "Japanese (basic)"],
   email: "santeripikkarainen@gmail.com",
   github: "https://github.com/SaneX8",
   linkedin: "https://linkedin.com/in/santeri-pikkarainen-360a4113a",
@@ -59,6 +59,25 @@ export const projects: Project[] = [
 // Paste your CV here as plain text (education, work experience, certificates, etc.).
 // The chatbot uses it to answer questions; it is not shown on the page.
 export const cv = `
+Note: this CV may be slightly out of date. For his current situation, suggest contacting him.
+
+Profile: IT graduate (Bachelor of Business Administration, IT) specialised in frontend technologies. Learns new tools and systems quickly, works efficiently under pressure and fits naturally into a team. Looking for roles where he can use his skills and grow as a software developer.
+
+Strengths: problem solving, teamwork, ability to learn, accuracy and attention to detail, working under pressure.
+
+Education:
+- 2024 — LAB University of Applied Sciences: Bachelor of Business Administration in IT (IT-tradenomi)
+- 2017 — Omnia Leppävaara: Vocational qualification in ICT (Datanomi), software development track
+
+Work experience:
+- 08/2024 – Salesperson, Alepa Lintuvaara (full-time). Customer service at the checkout and in the store, shelving, quality control of fresh products and keeping the store tidy. Also works as evening shift lead, making sure remaining tasks get done on time and delegating work to the team as needed.
+- 05/2023 – 07/2023 Maintenance Planner, HSY (Helsinki Region Environmental Services) (full-time). Data visualisation with QlikView, turning raw data into user-friendly charts.
+- 01/2022 – 03/2023 QlikView Designer, HSY (part-time). Data visualisation with QlikView, turning raw data into user-friendly charts.
+- 03/2016 – 07/2016 Junior Sitebuilder, Frantic Helsinki (full-time). Updated a client's website HTML and CSS content; the work also required JavaScript, FreeMarker and XML.
+
+Technical skills (from CV): HTML, CSS, JavaScript, Java, Next.js, C#, SQL, XML, Git/GitHub, data visualisation, Kanban/agile ways of working.
+
+Languages: Finnish (native), English (good), Swedish (basic), Japanese (basic).
 `;
 
 export function buildKnowledge(): string {
